@@ -12,7 +12,11 @@ I work at the intersection of AI, software architecture, and product engineering
 |---|---|
 | [VideoInWords](https://github.com/Hackusho/VideoInWords) | BLIP fine-tuning, multimodal AI, and video-frame captioning |
 | [Pirate Nation](https://github.com/PrimalTree/pirateNation/blob/main/docs/PORTFOLIO.md) | Full-stack applications, API design, and asynchronous score processing |
-| [deepCFB](https://github.com/Hackusho/Portfolio/blob/main/case-studies/deepcfb.md) | Historical statistical modeling and forecasting research |
+| [IEEE SANER-C 2025 publication](https://github.com/Hackusho/Portfolio/blob/main/case-studies/metamorphic-testing.md) | Metamorphic testing, mutation analysis and smart-contract verification |
+
+## Published research
+
+First-listed co-author of *Metamorphic Testing for Smart Contract Validation: A Case Study of Ethereum-Based Crowdfunding Contracts*, IEEE SANER-C 2025, pp. 97–105. [Publication](https://doi.org/10.1109/SANER-C66551.2025.00021) · [Preprint](https://arxiv.org/abs/2501.09955).
 
 ## Current development
 
