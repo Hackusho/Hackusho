@@ -18,13 +18,18 @@ I work at the intersection of AI, software architecture, and product engineering
 
 First-listed co-author of *Metamorphic Testing for Smart Contract Validation: A Case Study of Ethereum-Based Crowdfunding Contracts*, IEEE SANER-C 2025, pp. 97–105. [Publication](https://doi.org/10.1109/SANER-C66551.2025.00021) · [Preprint](https://arxiv.org/abs/2501.09955).
 
-## Current development
+## Additional engineering case studies
 
 | Project | Focus |
 |---|---|
 | [Mi Voz](https://github.com/Hackusho/Portfolio/blob/main/case-studies/mi-voz.md) | Bilingual accessible communication |
 | [Sports Forecast Lab](https://github.com/Hackusho/Portfolio/blob/main/case-studies/sports-forecast-lab.md) | Multi-sport forecasting, replay, and reproducible evaluation |
+| [Revenue Operations](https://github.com/Hackusho/Portfolio/blob/main/case-studies/revenue-operations.md) | Next.js, Supabase, business workflow and payment integration prototype |
+| [Agent Harness](https://github.com/Hackusho/Portfolio/blob/main/case-studies/agent-harness.md) | Dependency-free Python project scaffolding and task-contract validation |
+| [HealthBytes](https://github.com/Hackusho/Portfolio/blob/main/case-studies/healthbytes.md) | Recovered Flutter and Django wellness prototypes |
 | [Midas Seed](https://github.com/Hackusho/Portfolio/blob/main/case-studies/midas-seed.md) | Simulation-first capital intelligence research |
+
+The case studies document private implementations and their verification limits; they do not imply public source or production deployment.
 
 ## Technical focus
 
